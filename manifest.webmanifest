@@ -1,0 +1,10 @@
+{
+  "name": "내 건강",
+  "short_name": "내 건강",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06232B",
+  "theme_color": "#06232B",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
